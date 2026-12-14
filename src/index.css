@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --cm-bg: #312E2B;
+    --cm-panel: #262421;
+    --cm-panel-deep: #1E1C19;
+    --cm-hover: #3C3A37;
+    --cm-border: #3A3733;
+    --cm-text: #FFFFFF;
+    --cm-text-muted: #BABABA;
+    --cm-green: #81B64C;
+    --cm-green-hover: #A3D160;
+    --cm-green-shadow: #4E7827;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #312E2B;
+    color: #FFFFFF;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.cm-btn-green {
+  background-color: #81B64C;
+  color: #FFFFFF;
+  font-weight: 700;
+  border-radius: 10px;
+  box-shadow: 0 4px 0 #4E7827, 0 6px 14px rgba(0, 0, 0, 0.28);
+  transition: background-color 140ms ease, transform 90ms ease, box-shadow 90ms ease;
+}
+
+.cm-btn-green:hover:not(:disabled) {
+  background-color: #A3D160;
+}
+
+.cm-btn-green:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #4E7827, 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.cm-btn-green:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cm-btn-dark {
+  background-color: #3C3A37;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 3px 0 #23211E;
+  transition: background-color 140ms ease, transform 90ms ease, box-shadow 90ms ease;
+}
+
+.cm-btn-dark:hover:not(:disabled) {
+  background-color: #4A4744;
+}
+
+.cm-btn-dark:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #23211E;
+}
+
+.cm-btn-dark:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #211F1C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #46433E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5C5852;
+}
+
+@keyframes cmFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.cm-animate-in {
+  animation: cmFadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

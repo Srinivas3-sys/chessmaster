@@ -1,0 +1,242 @@
+[
+  {
+    "id": "cm-001",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "moves": ["h5f7"],
+    "rating": 650,
+    "themes": ["mateIn1", "attackingF2F7"],
+    "title": "Scholar's Mate Finish"
+  },
+  {
+    "id": "cm-002",
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "moves": ["d1d8"],
+    "rating": 700,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Back Rank Checkmate"
+  },
+  {
+    "id": "cm-003",
+    "fen": "r2qkb1r/ppp2ppp/2n1bn2/3pp3/4P3/1NN5/PPPP1PPP/R1BQKB1R w KQkq - 0 6",
+    "moves": ["e4d5", "f6d5", "c3d5"],
+    "rating": 1180,
+    "themes": ["fork", "opening", "advantage"],
+    "title": "Daily Puzzle: Central Clash"
+  },
+  {
+    "id": "cm-004",
+    "fen": "4r1k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1",
+    "moves": ["e2e8"],
+    "rating": 720,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Battery Back Rank Mate"
+  },
+  {
+    "id": "cm-005",
+    "fen": "4k3/8/4K3/8/8/8/6R1/8 w - - 0 1",
+    "moves": ["g2g8"],
+    "rating": 690,
+    "themes": ["mateIn1", "endgame"],
+    "title": "King & Rook Checkmate"
+  },
+  {
+    "id": "cm-006",
+    "fen": "4k3/3Q4/4K3/8/8/8/8/8 w - - 0 1",
+    "moves": ["d7e7"],
+    "rating": 660,
+    "themes": ["mateIn1", "endgame"],
+    "title": "Queen Kiss of Death"
+  },
+  {
+    "id": "cm-007",
+    "fen": "4r1k1/pp3ppp/8/8/3Q4/8/PP3PPP/6K1 b - - 0 1",
+    "moves": ["e8e1"],
+    "rating": 730,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Black Back Rank Mate"
+  },
+  {
+    "id": "cm-008",
+    "fen": "6k1/5ppp/4p3/8/8/2Q5/5PPP/6K1 w - - 0 1",
+    "moves": ["c3c8"],
+    "rating": 710,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Queen Back Rank Strike"
+  },
+  {
+    "id": "cm-009",
+    "fen": "r1bq1rk1/ppp2ppp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R w KQ - 0 8",
+    "moves": ["c4d5"],
+    "rating": 860,
+    "themes": ["pin", "capture"],
+    "title": "Pin & Win on d5"
+  },
+  {
+    "id": "cm-010",
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "moves": ["f3g5", "d7d5", "e4d5"],
+    "rating": 1020,
+    "themes": ["fork", "attackingF2F7"],
+    "title": "Fried Liver Knight Leap"
+  },
+  {
+    "id": "cm-011",
+    "fen": "r3k2r/ppp2ppp/2n1bn2/3q4/3P4/2N5/PP2BPPP/R1BQ1RK1 w kq - 0 10",
+    "moves": ["c3d5", "e6d5"],
+    "rating": 840,
+    "themes": ["capture", "advantage"],
+    "title": "Capture the Exposed Queen"
+  },
+  {
+    "id": "cm-012",
+    "fen": "r1b1k2r/ppppqppp/2n2n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R b KQkq - 0 6",
+    "moves": ["c5f2", "e1f2", "f6g4"],
+    "rating": 1240,
+    "themes": ["sacrifice", "fork", "attackingF2F7"],
+    "title": "Sacrifice on f2 + Fork"
+  },
+  {
+    "id": "cm-013",
+    "fen": "4k3/8/8/8/4N3/8/8/3R2K1 w - - 0 1",
+    "moves": ["e4f6", "e8e7", "d1d7"],
+    "rating": 1120,
+    "themes": ["fork", "endgame"],
+    "title": "Knight Fork Check"
+  },
+  {
+    "id": "cm-014",
+    "fen": "2r3k1/5ppp/8/8/1Q6/8/5PPP/1R4K1 w - - 0 1",
+    "moves": ["b4b8", "c8b8", "b1b8"],
+    "rating": 1350,
+    "themes": ["mateIn2", "sacrifice", "deflection", "backRankMate"],
+    "title": "Queen Deflection Mate in 2"
+  },
+  {
+    "id": "cm-015",
+    "fen": "6k1/5ppp/8/8/8/1B6/5PPP/3R2K1 w - - 0 1",
+    "moves": ["d1d8"],
+    "rating": 750,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Bishop-Guarded Back Rank"
+  },
+  {
+    "id": "cm-016",
+    "fen": "1k6/ppp5/8/8/8/3Q4/2R5/6K1 w - - 0 1",
+    "moves": ["d3d8"],
+    "rating": 780,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Clean Queen Mate"
+  },
+  {
+    "id": "cm-017",
+    "fen": "r4rk1/ppp2ppp/2n5/3q4/3P4/2N5/PP3PPP/R2Q1RK1 w - - 0 12",
+    "moves": ["c3d5"],
+    "rating": 800,
+    "themes": ["capture", "advantage"],
+    "title": "Free Queen on d5"
+  },
+  {
+    "id": "cm-018",
+    "fen": "4r1k1/1p3ppp/p7/3N4/8/8/1P3PPP/4R1K1 w - - 0 1",
+    "moves": ["e1e8"],
+    "rating": 740,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Rook Takes & Mates"
+  },
+  {
+    "id": "cm-019",
+    "fen": "2r3k1/5ppp/8/8/8/1Q6/5PPP/1R4K1 w - - 0 1",
+    "moves": ["b3b8", "c8b8", "b1b8"],
+    "rating": 1220,
+    "themes": ["mateIn2", "backRankMate", "endgame"],
+    "title": "Battery Back Rank Mate in 2"
+  },
+  {
+    "id": "cm-020",
+    "fen": "r1bqkb1r/pppp1ppp/2n5/4p3/4n3/3P1N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+    "moves": ["d3e4"],
+    "rating": 700,
+    "themes": ["capture", "opening"],
+    "title": "Punish Hanging Knight"
+  },
+  {
+    "id": "cm-021",
+    "fen": "5rk1/4Qppp/3P4/1B6/8/8/5PPP/4R1K1 w - - 0 1",
+    "moves": ["e7f8", "g8f8", "e1e8"],
+    "rating": 1290,
+    "themes": ["mateIn2", "sacrifice", "backRankMate"],
+    "title": "Smashing the Back Rank"
+  },
+  {
+    "id": "cm-022",
+    "fen": "r2qk2r/ppp2ppp/2n5/2b1p1B1/4P3/2NP4/PPP2PPP/R2QK2R b KQkq - 0 8",
+    "moves": ["d8g5"],
+    "rating": 830,
+    "themes": ["capture", "advantage"],
+    "title": "Grab the Loose Bishop"
+  },
+  {
+    "id": "cm-023",
+    "fen": "6k1/5p1p/6p1/8/8/1Q6/5PPP/4R1K1 w - - 0 1",
+    "moves": ["e1e8", "g8g7", "b3c3"],
+    "rating": 1380,
+    "themes": ["skewer", "backRankMate", "endgame"],
+    "title": "Rook Check + Queen Follow-Up"
+  },
+  {
+    "id": "cm-024",
+    "fen": "r1b1k2r/ppppqppp/2n5/2b5/2B1P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 0 6",
+    "moves": ["e8g8"],
+    "rating": 900,
+    "themes": ["kingSafety", "opening"],
+    "title": "Castle Before the Storm"
+  },
+  {
+    "id": "cm-025",
+    "fen": "4k2q/8/8/8/8/8/8/R5K1 w - - 0 1",
+    "moves": ["a1a8", "e8e7", "a8h8"],
+    "rating": 1080,
+    "themes": ["skewer", "endgame"],
+    "title": "Back Rank Skewer"
+  },
+  {
+    "id": "cm-026",
+    "fen": "3rkr2/4pp2/8/8/8/3Q4/3R4/6K1 w - - 0 1",
+    "moves": ["d3d8"],
+    "rating": 770,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Battery Smash on d8"
+  },
+  {
+    "id": "cm-027",
+    "fen": "r2q1rk1/ppp2ppp/2n1bn2/3p4/3P4/2NBPN2/PPP2PPP/R2Q1RK1 w - - 0 9",
+    "moves": ["f3g5"],
+    "rating": 1160,
+    "themes": ["attackingF2F7", "discoveredAttack"],
+    "title": "Target the Bishop & h7"
+  },
+  {
+    "id": "cm-028",
+    "fen": "r1bq1rk1/ppp2ppp/2n5/3p4/1b1P4/2N1PN2/PPP2PPP/R1BQKB1R w KQ - 0 7",
+    "moves": ["f1d3"],
+    "rating": 960,
+    "themes": ["pin", "opening"],
+    "title": "Develop Under the Pin"
+  },
+  {
+    "id": "cm-029",
+    "fen": "6k1/5ppp/8/8/4N3/8/5PPP/3R2K1 w - - 0 1",
+    "moves": ["d1d8"],
+    "rating": 700,
+    "themes": ["mateIn1", "backRankMate", "endgame"],
+    "title": "Classic Back Rank"
+  },
+  {
+    "id": "cm-030",
+    "fen": "6k1/3r1ppp/8/8/8/3Q4/5PPP/3R2K1 w - - 0 1",
+    "moves": ["d3d7"],
+    "rating": 810,
+    "themes": ["pin", "capture", "endgame"],
+    "title": "Exploit the Back Rank Pin"
+  }
+]

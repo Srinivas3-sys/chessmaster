@@ -1,0 +1,541 @@
+[
+  {
+    "id": "italian-classical",
+    "eco": "C53",
+    "name": "Italian Game: Classical (Giuoco Piano)",
+    "category": "e4",
+    "side": "w",
+    "popularity": 96,
+    "level": "Beginner",
+    "summary": "One of the oldest and clearest classical openings: fight for the center, target f7, and castle quickly.",
+    "moves": [
+      { "san": "e4", "idea": "Claims central space and opens lines for the queen and light-squared bishop." },
+      { "san": "e5", "idea": "Black mirrors the central claim and prevents White from playing d4 uncontested." },
+      { "san": "Nf3", "idea": "Develops a knight toward the center while immediately attacking the e5 pawn." },
+      { "san": "Nc6", "idea": "Defends e5 naturally while developing a queenside piece." },
+      { "san": "Bc4", "idea": "Targets the vulnerable f7 square — defended only by Black's king." },
+      { "san": "Bc5", "idea": "Black develops actively onto the a7-g1 diagonal and eyes f2." },
+      { "san": "c3", "idea": "Prepares a strong central pawn push with d4 while creating a retreat square on c2." },
+      { "san": "Nf6", "idea": "Develops and counterattacks White's unprotected e4 pawn." },
+      { "san": "d4", "idea": "Strikes in the center with tempo against the c5 bishop." }
+    ],
+    "plans": {
+      "white": ["Build a broad e4+d4 pawn center", "Castle kingside and route Nb1-d2-f1-g3", "Use the open c3-d4 tension to pressure f7 or e5"],
+      "black": ["Maintain central presence with ...d6 or ...exd4", "Pin White's knight with ...Bg4 when appropriate", "Castle early and challenge the d-file"]
+    },
+    "traps": [
+      {
+        "name": "Legal's / f7 Sacrifice Trap",
+        "description": "If Black plays greedily without defending f7, Bxf7+ wins the king's shelter.",
+        "line": ["e4", "e5", "Nf3", "Nc6", "Bc4", "d6", "Nc3", "Bg4", "h3", "Bh5", "Nxe5", "Bxd1", "Bxf7+", "Ke7", "Nd5#"]
+      }
+    ]
+  },
+  {
+    "id": "italian-fried-liver",
+    "eco": "C57",
+    "name": "Italian Game: Two Knights & Knight Attack",
+    "category": "e4",
+    "side": "w",
+    "popularity": 88,
+    "level": "Intermediate",
+    "summary": "Sharp tactical battle where White launches Ng5 on move 4 to put immediate pressure on f7.",
+    "moves": [
+      { "san": "e4", "idea": "Seizes central space and opens diagonals." },
+      { "san": "e5", "idea": "Matches White in the center." },
+      { "san": "Nf3", "idea": "Attacks e5 and prepares kingside castling." },
+      { "san": "Nc6", "idea": "Protects the e5 pawn." },
+      { "san": "Bc4", "idea": "Aims directly at f7." },
+      { "san": "Nf6", "idea": "Two Knights Defense — counterattacks e4 instead of mirroring Bc5." },
+      { "san": "Ng5", "idea": "Doubles up on f7 immediately, forcing Black into tactical defense." },
+      { "san": "d5", "idea": "The only strong reply — blocks the bishop's diagonal on f7." },
+      { "san": "exd5", "idea": "Wins a pawn and forces Black to decide how to recapture." }
+    ],
+    "plans": {
+      "white": ["Exploit Black's exposed king after Nxf7 or pressure d5 with Qf3/Nc3", "Castle quickly and keep initiative"],
+      "black": ["Play 5...Na5 (Polerio Defense) to kick the c4 bishop rather than 5...Nxd5?", "Sacrifice a pawn for rapid development"]
+    },
+    "traps": [
+      {
+        "name": "The Fried Liver Attack (5...Nxd5?)",
+        "description": "Recapturing with the knight allows 6. Nxf7! Kxf7 7. Qf3+ with a crushing attack.",
+        "line": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7", "Kxf7", "Qf3+"]
+      }
+    ]
+  },
+  {
+    "id": "ruy-lopez",
+    "eco": "C70",
+    "name": "Ruy Lopez: Morphy Defense",
+    "category": "e4",
+    "side": "w",
+    "popularity": 94,
+    "level": "Intermediate",
+    "summary": "The Spanish Opening — timeless Grandmaster favorite fighting for long-term central and strategic control.",
+    "moves": [
+      { "san": "e4", "idea": "Occupies the center and opens lines." },
+      { "san": "e5", "idea": "Stakes an equal share of the center." },
+      { "san": "Nf3", "idea": "Develops with an attack on e5." },
+      { "san": "Nc6", "idea": "Defends e5 with a knight." },
+      { "san": "Bb5", "idea": "Pins/pressures the defender of e5 and prepares fast castling." },
+      { "san": "a6", "idea": "Questions the bishop immediately, forcing it to declare its intentions." },
+      { "san": "Ba4", "idea": "Keeps the bishop on the dangerous a4-e8 diagonal." },
+      { "san": "Nf6", "idea": "Develops and attacks e4." },
+      { "san": "O-O", "idea": "Tucks the king away while leaving e4 tactically defended." }
+    ],
+    "plans": {
+      "white": ["Play Re1 and c3 followed by d4 to seize the center", "Maneuver Nb1-d2-f1-g3 toward the kingside"],
+      "black": ["Play ...Be7, ...b5, and ...d6 to solidify e5", "Counterplay in the center with ...d5 or ...c5"]
+    },
+    "traps": [
+      {
+        "name": "Noah's Ark Trap",
+        "description": "If White grabs the b5/d5 pawns prematurely, Black traps the b3 bishop with ...c5 and ...c4!",
+        "line": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "d6", "d4", "b5", "Bb3", "Nxd4", "Nxd4", "exd4", "Qxd4", "c5", "Qd5", "Be6", "Qc6+", "Bd7", "Qd5", "c4"]
+      }
+    ]
+  },
+  {
+    "id": "scotch-game",
+    "eco": "C45",
+    "name": "Scotch Game: Classical Variation",
+    "category": "e4",
+    "side": "w",
+    "popularity": 82,
+    "level": "Beginner",
+    "summary": "Open the center on move 3 to create immediate piece activity and open diagonals.",
+    "moves": [
+      { "san": "e4", "idea": "Claims central space." },
+      { "san": "e5", "idea": "Mirrors White." },
+      { "san": "Nf3", "idea": "Attacks e5." },
+      { "san": "Nc6", "idea": "Defends e5." },
+      { "san": "d4", "idea": "Immediately challenges Black's e5 pawn before Black can consolidate." },
+      { "san": "exd4", "idea": "Almost forced to avoid losing central space." },
+      { "san": "Nxd4", "idea": "Centralizes the knight cleanly." },
+      { "san": "Bc5", "idea": "Develops and pressures the centralized d4 knight." }
+    ],
+    "plans": {
+      "white": ["Support d4 with Be3 and c3, or exchange on c6 to damage Black's pawns", "Develop rapidly and target f7/kingside"],
+      "black": ["Challenge the center with ...Qh4 or ...Nf6", "Develop harmoniously and castle"]
+    },
+    "traps": [
+      {
+        "name": "Scotch Fork Trap",
+        "description": "Careless recapture with ...Nxd4? leaves Black's queen exposed or allows e5 pressure.",
+        "line": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nxd4", "Qxd4", "d6", "Nc3", "Nf6", "Bf4"]
+      }
+    ]
+  },
+  {
+    "id": "sicilian-open",
+    "eco": "B32",
+    "name": "Sicilian Defense: Open Variation",
+    "category": "e4",
+    "side": "b",
+    "popularity": 95,
+    "level": "Intermediate",
+    "summary": "Black's sharpest counterattacking response to 1.e4 — fighting asymmetrically for the d4 square and c-file.",
+    "moves": [
+      { "san": "e4", "idea": "White claims the center." },
+      { "san": "c5", "idea": "Fights for d4 asymmetrically and prepares a half-open c-file." },
+      { "san": "Nf3", "idea": "Prepares d4 and controls central dark squares." },
+      { "san": "Nc6", "idea": "Develops and reinforces d4." },
+      { "san": "d4", "idea": "Opens the center before Black finishes development." },
+      { "san": "cxd4", "idea": "Trades a flank c-pawn for White's central d-pawn." },
+      { "san": "Nxd4", "idea": "Centralizes the knight on a commanding square." },
+      { "san": "Nf6", "idea": "Develops with tempo against e4." }
+    ],
+    "plans": {
+      "white": ["Develop with Nc3, Be3, Qd2 and launch a kingside pawn storm (f3, g4)"],
+      "black": ["Use the half-open c-file with ...Rc8 and ...Na5-c4", "Break in the center with ...d5 when ready"]
+    },
+    "traps": [
+      {
+        "name": "Early Queen Trap Idea",
+        "description": "In the Sicilian, greedy flank grabs can leave pieces tangled.",
+        "line": ["e4", "c5", "Nf3", "Nc6", "d4", "cxd4", "Nxd4", "e5", "Nb5", "d6", "N1c3", "a6", "Na3", "b5", "Nd5"]
+      }
+    ]
+  },
+  {
+    "id": "sicilian-najdorf",
+    "eco": "B90",
+    "name": "Sicilian Defense: Najdorf Variation",
+    "category": "e4",
+    "side": "b",
+    "popularity": 93,
+    "level": "Advanced",
+    "summary": "Bobby Fischer and Garry Kasparov's flagship weapon: flexible, razor-sharp, and full of counterattacking energy.",
+    "moves": [
+      { "san": "e4", "idea": "Central control." },
+      { "san": "c5", "idea": "Asymmetric fight for d4." },
+      { "san": "Nf3", "idea": "Develops and prepares d4." },
+      { "san": "d6", "idea": "Prevents e5 and keeps central pawns flexible." },
+      { "san": "d4", "idea": "Opens the d-file and c-file." },
+      { "san": "cxd4", "idea": "Exchanges flank pawn for central pawn." },
+      { "san": "Nxd4", "idea": "Re-establishes central presence." },
+      { "san": "Nf6", "idea": "Attacks e4 immediately." },
+      { "san": "Nc3", "idea": "Defends e4 and controls d5." },
+      { "san": "a6", "idea": "The signature Najdorf move — stops Bb5/Nb5 and prepares ...e5 or ...b5." }
+    ],
+    "plans": {
+      "white": ["English Attack (Be3, f3, Qd2, O-O-O) or Bg5 pin", "Attack Black's king on the kingside"],
+      "black": ["Expand on the queenside with ...b5, ...Bb7, ...Rc8", "Control d5 and counter-strike with ...e5 or ...d5"]
+    },
+    "traps": [
+      {
+        "name": "Poisoned Pawn Trap",
+        "description": "Black grabs b2 with ...Qb6, daring White to trap the queen.",
+        "line": ["e4", "c5", "Nf3", "d6", "d4", "cxd4", "Nxd4", "Nf6", "Nc3", "a6", "Bg5", "e6", "f4", "Qb6", "Qd2", "Qxb2", "Rb1", "Qa3"]
+      }
+    ]
+  },
+  {
+    "id": "sicilian-alapin",
+    "eco": "B22",
+    "name": "Sicilian Defense: Alapin Variation",
+    "category": "e4",
+    "side": "w",
+    "popularity": 85,
+    "level": "Beginner",
+    "summary": "A practical, low-theory Anti-Sicilian aiming to build a classical e4+d4 pawn center.",
+    "moves": [
+      { "san": "e4", "idea": "Takes central space." },
+      { "san": "c5", "idea": "Challenges d4." },
+      { "san": "c3", "idea": "Prepares d4 so White can recapture with a pawn and keep a big center." },
+      { "san": "Nf6", "idea": "Attacks e4 right away." },
+      { "san": "e5", "idea": "Gains space and kicks the knight to d5." },
+      { "san": "Nd5", "idea": "Centralizes the knight temporarily." },
+      { "san": "d4", "idea": "Claims the center while preparing to develop bishops." },
+      { "san": "cxd4", "idea": "Challenges the center." },
+      { "san": "Nf3", "idea": "Develops smoothly before recapturing." }
+    ],
+    "plans": {
+      "white": ["Play Bc4, O-O, and cxd4 with harmonious development", "Keep an active kingside attack against Black's center"],
+      "black": ["Challenge White's center with ...d6 and ...Nc6", "Create pressure on d4 with ...Bg4"]
+    },
+    "traps": [
+      {
+        "name": "Alapin Queen Fork",
+        "description": "If Black plays 3...d5 4.exd5 Qxd5 5.d4, White gets effortless development.",
+        "line": ["e4", "c5", "c3", "d5", "exd5", "Qxd5", "d4", "Nc6", "Nf3", "Bg4", "Be2", "e6", "O-O"]
+      }
+    ]
+  },
+  {
+    "id": "french-advance",
+    "eco": "C02",
+    "name": "French Defense: Advance Variation",
+    "category": "e4",
+    "side": "b",
+    "popularity": 87,
+    "level": "Beginner",
+    "summary": "Solid pawn chain structure where Black attacks the base of White's d4-e5 chain with ...c5.",
+    "moves": [
+      { "san": "e4", "idea": "Central claim." },
+      { "san": "e6", "idea": "Prepares a rock-solid ...d5 challenge." },
+      { "san": "d4", "idea": "Takes the full two-pawn center." },
+      { "san": "d5", "idea": "Immediately strikes at e4." },
+      { "san": "e5", "idea": "Gains space and locks the center into a pawn chain." },
+      { "san": "c5", "idea": "Attacks the base of White's pawn chain on d4." },
+      { "san": "c3", "idea": "Reinforces d4 with a pawn." },
+      { "san": "Nc6", "idea": "Adds pressure onto d4." },
+      { "san": "Nf3", "idea": "Defends d4 with a piece." },
+      { "san": "Qb6", "idea": "Increases pressure on d4 and eyes b2." }
+    ],
+    "plans": {
+      "white": ["Hold d4 firmly with Be2 and O-O", "Attack on the kingside using the space advantage from e5"],
+      "black": ["Pile up on d4 with ...cxd4, ...Nc6, ...Qb6, ...Nf5", "Undermine e5 later with ...f6"]
+    },
+    "traps": [
+      {
+        "name": "Milner-Barry Gambit Trap",
+        "description": "Black can win the d4 pawn, but grabbing b2 too greedily can trap the queen!",
+        "line": ["e4", "e6", "d4", "d5", "e5", "c5", "c3", "Nc6", "Nf3", "Qb6", "Bd3", "cxd4", "cxd4", "Nxd4", "Nxd4", "Qxd4", "Bb5+"]
+      }
+    ]
+  },
+  {
+    "id": "caro-kann-advance",
+    "eco": "B12",
+    "name": "Caro-Kann Defense: Advance Variation",
+    "category": "e4",
+    "side": "b",
+    "popularity": 89,
+    "level": "Beginner",
+    "summary": "Rock-solid defense that frees the light-squared bishop to f5 before closing the pawn chain with ...e6.",
+    "moves": [
+      { "san": "e4", "idea": "Claims central space." },
+      { "san": "c6", "idea": "Prepares ...d5 while keeping the c8-h3 diagonal open for the light-squared bishop." },
+      { "san": "d4", "idea": "Occupies the center." },
+      { "san": "d5", "idea": "Challenges e4." },
+      { "san": "e5", "idea": "Gains space and restricts Black's f6 square." },
+      { "san": "Bf5", "idea": "Develops the 'problem bishop' outside the pawn chain before playing ...e6." },
+      { "san": "Nf3", "idea": "Develops cleanly and prepares Be2/O-O." },
+      { "san": "e6", "idea": "Solidifies d5 and prepares ...c5." }
+    ],
+    "plans": {
+      "white": ["Short Variation (Be2, O-O) or Tal Attack (h4-h5) to hunt the f5 bishop"],
+      "black": ["Strike at White's center with ...c5 and ...Nc6", "Trade off the light-squared bishop cleanly"]
+    },
+    "traps": [
+      {
+        "name": "Caro-Kann Smothered Mate Trap",
+        "description": "A classic blunder after 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Qe2 Ngf6??",
+        "line": ["e4", "c6", "d4", "d5", "Nc3", "dxe4", "Nxe4", "Nd7", "Qe2", "Ngf6", "Nd6#"]
+      }
+    ]
+  },
+  {
+    "id": "scandinavian",
+    "eco": "B01",
+    "name": "Scandinavian Defense: Main Line",
+    "category": "e4",
+    "side": "b",
+    "popularity": 78,
+    "level": "Beginner",
+    "summary": "Direct move-1 central confrontation that gives Black an easy-to-learn, solid structure.",
+    "moves": [
+      { "san": "e4", "idea": "Controls central squares." },
+      { "san": "d5", "idea": "Immediately challenges e4 on move 1." },
+      { "san": "exd5", "idea": "Wins space and opens the e-file." },
+      { "san": "Qxd5", "idea": "Recaptures cleanly; the queen will drop back to a5 or d6." },
+      { "san": "Nc3", "idea": "Develops with tempo against the queen." },
+      { "san": "Qa5", "idea": "The safest square — pins White's c3 knight once ...Nf6/...c6/...Bg4 arrive." },
+      { "san": "d4", "idea": "Claims central space." },
+      { "san": "Nf6", "idea": "Develops and controls e4/d5." }
+    ],
+    "plans": {
+      "white": ["Develop rapidly with Nf3, Bd2/Bc4, Ne5 and use the tempo lead"],
+      "black": ["Play ...c6, ...Bf5/...Bg4, ...e6, and castle cleanly with a rock-solid pawn chain"]
+    },
+    "traps": [
+      {
+        "name": "Greed Trap on d4",
+        "description": "If White tries too hard to trap the queen or leaves b2 undefended, Black gets quick counterplay.",
+        "line": ["e4", "d5", "exd5", "Qxd5", "Nc3", "Qa5", "Bc4", "Nf6", "d3", "Bg4", "Nge2", "Nc6"]
+      }
+    ]
+  },
+  {
+    "id": "queens-gambit",
+    "eco": "D06",
+    "name": "Queen's Gambit",
+    "category": "d4",
+    "side": "w",
+    "popularity": 96,
+    "level": "Beginner",
+    "summary": "The foundational 1.d4 opening — White offers the c4 flank pawn to deflect Black's central d5 pawn.",
+    "moves": [
+      { "san": "d4", "idea": "Claims central space and protects c4/e4." },
+      { "san": "d5", "idea": "Anchors a strong central pawn on d5." },
+      { "san": "c4", "idea": "Attacks d5 from the flank — not a true sacrifice since White wins it back easily." },
+      { "san": "e6", "idea": "Queen's Gambit Declined: holds d5 solidly with a pawn." },
+      { "san": "Nc3", "idea": "Increases pressure on d5 and controls e4." },
+      { "san": "Nf6", "idea": "Develops and reinforces d5." },
+      { "san": "Bg5", "idea": "Pins the f6 knight to the queen, indirectly pressuring d5." }
+    ],
+    "plans": {
+      "white": ["Minority attack on the queenside (b4-b5) or central break e4", "Develop harmoniously and pressure d5/c6"],
+      "black": ["Break free with ...c5 or ...e5 after castling", "Unpin with ...Be7 and ...Nbd7"]
+    },
+    "traps": [
+      {
+        "name": "Elephant Trap",
+        "description": "Black sacrifices the d5 pawn to win White's Bg5 bishop via ...Bb4+!",
+        "line": ["d4", "d5", "c4", "e6", "Nc3", "Nf6", "Bg5", "Nbd7", "cxd5", "exd5", "Nxd5", "Nxd5", "Bxd8", "Bb4+", "Qd2", "Bxd2+"]
+      }
+    ]
+  },
+  {
+    "id": "slav-defense",
+    "eco": "D10",
+    "name": "Slav Defense",
+    "category": "d4",
+    "side": "b",
+    "popularity": 88,
+    "level": "Intermediate",
+    "summary": "Supports d5 with ...c6 so Black's light-squared bishop isn't locked inside the pawn chain.",
+    "moves": [
+      { "san": "d4", "idea": "Occupies the center." },
+      { "san": "d5", "idea": "Fights for central equality." },
+      { "san": "c4", "idea": "Challenges d5." },
+      { "san": "c6", "idea": "Reinforces d5 while keeping the c8 bishop free to move to f5 or g4." },
+      { "san": "Nf3", "idea": "Develops and stops ...e5." },
+      { "san": "Nf6", "idea": "Covers e4 and develops naturally." },
+      { "san": "Nc3", "idea": "Adds pressure to d5." },
+      { "san": "dxc4", "idea": "Wins a temporary pawn and prepares ...b5 or ...Bf5." }
+    ],
+    "plans": {
+      "white": ["Play a4 to prevent ...b5, recapture on c4, and push e4"],
+      "black": ["Develop the c8 bishop to f5, play ...e6, and equalize cleanly"]
+    },
+    "traps": [
+      {
+        "name": "Slav Bishop Snare",
+        "description": "Early ...Bf5 can let White attack b7 with Qb3.",
+        "line": ["d4", "d5", "c4", "c6", "Nf3", "Nf6", "Nc3", "Bf5", "cxd5", "cxd5", "Qb3"]
+      }
+    ]
+  },
+  {
+    "id": "london-system",
+    "eco": "D02",
+    "name": "London System",
+    "category": "d4",
+    "side": "w",
+    "popularity": 92,
+    "level": "Beginner",
+    "summary": "Universal, rock-solid pawn pyramid (c3-d4-e3) with an active dark-squared bishop on f4.",
+    "moves": [
+      { "san": "d4", "idea": "Takes central space." },
+      { "san": "d5", "idea": "Mirrors the central claim." },
+      { "san": "Bf4", "idea": "Develops the dark-squared bishop outside the pawn chain before playing e3." },
+      { "san": "Nf6", "idea": "Develops and controls e4." },
+      { "san": "e3", "idea": "Locks in a sturdy central triangle and opens the f1 bishop." },
+      { "san": "c5", "idea": "Black challenges d4 right away." },
+      { "san": "c3", "idea": "Completes the unbreakable c3-d4-e3 pawn pyramid." },
+      { "san": "Nc6", "idea": "Develops toward the center." },
+      { "san": "Nd2", "idea": "Supports e4 and avoids blocking the c-pawn." }
+    ],
+    "plans": {
+      "white": ["Plant a knight on e5 supported by f4, or push h3/Bd3 and attack on the kingside"],
+      "black": ["Attack White's dark-squared bishop with ...Bd6 or challenge with ...Qb6 and ...cxd4"]
+    },
+    "traps": [
+      {
+        "name": "Greek Gift on h7",
+        "description": "If Black castles into a passive setup, Bxh7+ Kxh7 Ng5+ can be devastating.",
+        "line": ["d4", "d5", "Bf4", "Nf6", "e3", "e6", "Bd3", "Bd6", "Bg3", "O-O", "Nd2", "c5", "c3", "Nc6", "Ngf3"]
+      }
+    ]
+  },
+  {
+    "id": "kings-indian",
+    "eco": "E60",
+    "name": "King's Indian Defense",
+    "category": "d4",
+    "side": "b",
+    "popularity": 90,
+    "level": "Intermediate",
+    "summary": "Hypermodern counterattack: let White build a big center, then blow it apart with ...e5 and a kingside storm.",
+    "moves": [
+      { "san": "d4", "idea": "Claims central space." },
+      { "san": "Nf6", "idea": "Prevents e4 immediately and develops flexibly." },
+      { "san": "c4", "idea": "Gains queenside and central space." },
+      { "san": "g6", "idea": "Prepares to fianchetto the bishop onto the long h8-a1 diagonal." },
+      { "san": "Nc3", "idea": "Prepares e4." },
+      { "san": "Bg7", "idea": "Aims the 'dragon' bishop straight at White's queenside." },
+      { "san": "e4", "idea": "White builds a broad classical pawn center." },
+      { "san": "d6", "idea": "Stops e5 and prepares ...e5." },
+      { "san": "Nf3", "idea": "Develops and supports d4/e5." },
+      { "san": "O-O", "idea": "Secures the king before launching central counterplay." }
+    ],
+    "plans": {
+      "white": ["Expand on the queenside with Be2, O-O, b4, c5 and attack Black's queenside"],
+      "black": ["Play ...e5, close the center if White plays d5, then launch ...f5, ...g5, ...f4 at White's king"]
+    },
+    "traps": [
+      {
+        "name": "e5 Central Counter-Strike",
+        "description": "If White delays development, ...e5 puts immediate pressure on d4.",
+        "line": ["d4", "Nf6", "c4", "g6", "Nc3", "Bg7", "e4", "d6", "Be2", "O-O", "Nf3", "e5", "O-O", "Nc6", "d5", "Ne7"]
+      }
+    ]
+  },
+  {
+    "id": "nimzo-indian",
+    "eco": "E20",
+    "name": "Nimzo-Indian Defense",
+    "category": "d4",
+    "side": "b",
+    "popularity": 89,
+    "level": "Advanced",
+    "summary": "Grandmaster favorite: pin the c3 knight to control e4 and damage White's pawn structure.",
+    "moves": [
+      { "san": "d4", "idea": "Takes central space." },
+      { "san": "Nf6", "idea": "Controls e4 and d5." },
+      { "san": "c4", "idea": "Gains space." },
+      { "san": "e6", "idea": "Opens the diagonal for the f8 bishop." },
+      { "san": "Nc3", "idea": "Prepares e4." },
+      { "san": "Bb4", "idea": "The Nimzo-Indian pin — stops e4 and threatens to double White's c-pawns." },
+      { "san": "e3", "idea": "Rubinstein System — supports d4 and prepares Bd3/Ne2." },
+      { "san": "O-O", "idea": "Castles quickly before declaring central pawns." }
+    ],
+    "plans": {
+      "white": ["Claim the bishop pair and build a strong center with f3 + e4"],
+      "black": ["Create doubled c-pawns with ...Bxc3+ and blockade c4 with ...c5, ...Nc6, ...b6, ...Ba6"]
+    },
+    "traps": [
+      {
+        "name": "Ne4 Pressure on c3",
+        "description": "Black piles up on the pinned c3 knight with ...Ne4 and ...c5.",
+        "line": ["d4", "Nf6", "c4", "e6", "Nc3", "Bb4", "Qc2", "O-O", "a3", "Bxc3+", "Qxc3", "b6", "Bg5", "Bb7"]
+      }
+    ]
+  },
+  {
+    "id": "english-opening",
+    "eco": "A20",
+    "name": "English Opening: Reversed Sicilian",
+    "category": "flank",
+    "side": "w",
+    "popularity": 83,
+    "level": "Intermediate",
+    "summary": "Flexible flank opening controlling d5 from the side — often transposes into favorable Sicilian structures.",
+    "moves": [
+      { "san": "c4", "idea": "Controls d5 from the flank and keeps central pawn options flexible." },
+      { "san": "e5", "idea": "Black takes central space, creating a Reversed Sicilian." },
+      { "san": "Nc3", "idea": "Controls d5 and e4." },
+      { "san": "Nf6", "idea": "Develops toward the center." },
+      { "san": "g3", "idea": "Prepares a powerful fianchetto bishop on g2." },
+      { "san": "d5", "idea": "Black strikes in the center." },
+      { "san": "cxd5", "idea": "Trades flank pawn for central pawn." },
+      { "san": "Nxd5", "idea": "Centralizes the knight." },
+      { "san": "Bg2", "idea": "Aims down the long h1-a8 diagonal directly at d5 and b7." }
+    ],
+    "plans": {
+      "white": ["Expand on the queenside with Rb1, b4, b5 while Bg2 eyes d5"],
+      "black": ["Maintain central control with ...Be6, ...Nc6, ...Be7 and castle kingside"]
+    },
+    "traps": [
+      {
+        "name": "Long Diagonal Discovery",
+        "description": "Once Bg2 is active, moving the c3 knight can unleash sudden pressure on b7.",
+        "line": ["c4", "e5", "Nc3", "Nc6", "g3", "g6", "Bg2", "Bg7", "e3", "d6", "Nge2"]
+      }
+    ]
+  },
+  {
+    "id": "reti-opening",
+    "eco": "A06",
+    "name": "Réti Opening: King's Indian Attack",
+    "category": "flank",
+    "side": "w",
+    "popularity": 76,
+    "level": "Intermediate",
+    "summary": "Hypermodern control of e5 and d4 with pieces before committing central pawns.",
+    "moves": [
+      { "san": "Nf3", "idea": "Controls e5 and d4 immediately without fixing pawn structure." },
+      { "san": "d5", "idea": "Black occupies the center." },
+      { "san": "c4", "idea": "Attacks d5 from the flank immediately." },
+      { "san": "e6", "idea": "Supports d5 solidly." },
+      { "san": "g3", "idea": "Prepares Bg2 to pressure d5 along the long diagonal." },
+      { "san": "Nf6", "idea": "Develops and guards d5." },
+      { "san": "Bg2", "idea": "Completes the hypermodern fianchetto." },
+      { "san": "Be7", "idea": "Prepares castling." },
+      { "san": "O-O", "idea": "Brings the king to safety." }
+    ],
+    "plans": {
+      "white": ["Pressure d5 with b3, Bb2, and d3/e4 or d4"],
+      "black": ["Hold the center with ...c6 or expand with ...d4 when appropriate"]
+    },
+    "traps": [
+      {
+        "name": "Queen's Gambit Transposition Trap",
+        "description": "Careless pawn grabs on c4 let White regain the pawn with Qa4+.",
+        "line": ["Nf3", "d5", "c4", "dxc4", "Qa4+", "Nc6", "Qxc4"]
+      }
+    ]
+  }
+]
